@@ -3,6 +3,7 @@ import React, { Suspense } from "react";
 
 // pages
 import FullPage from "./FullPage";
+import NotFound from "./NotFound";
 const Home = React.lazy(() => import("./pages/Home"));
 const Fly = React.lazy(() => import("./pages/Fly"));
 const About = React.lazy(() => import("./pages/About"));
@@ -40,6 +41,7 @@ function App() {
             <Route path="fly" element={<Fly />} />
             <Route path="about" element={<About />} />
             <Route path="gallery" element={<Gallery />} />
+            <Route path="*" element={<NotFound />} />          
           </Route>
         </Routes>
       </Suspense>

@@ -24,7 +24,10 @@ const ComfortAndQuality = () => (
     >
       <div className="flex flex-col items-center">
         <div className="w-[330px] h-[180px] bg-[url('/images/pilots/lasha.webp')] bg-cover rounded-md shadow-md"></div>
-        <a
+        <a onClick={() => {
+          gtag('event', 'conversion', { send_to: 'AW-16757016586/8RNyCL-Z5sMdEIqQr7Y-' });
+        }}
+
           href="https://api.whatsapp.com/send/?phone=%2B995598555791&text&type=phone_number&app_absent=0"
           target="_blank"
           className="mt-4 px-6 py-3 bg-blue-900 text-white rounded-lg text-lg hover:bg-blue-800 transition"
